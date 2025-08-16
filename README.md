@@ -120,7 +120,7 @@ If you would like to **improve or add new features**, you're welcome to:
 
 ## 👨‍💻 Author
 
-Developed by **Vamsidhar Reddy**
+Developed by **Devendra Reddy**
 
 ---
 
